@@ -16,8 +16,8 @@ These terms are binding and apply to any use of the services by you and anyone w
 
 * We also aren't legally responsible for:
 
-* any actions or non-actions of other people which disrupt access to our services. Including the content and nature of any data that you upload, access or share. The content of ads appearing on our App (including links to advertisers' own Apps) as the advertisers are responsible for the ads and we don't endorse the advertisers' products. The content of other people's Apps even if a link to their website is included on our App.
++ - any actions or non-actions of other people which disrupt access to our services. Including the content and nature of any data that you upload, access or share. The content of ads appearing on our App (including links to advertisers' own Apps) as the advertisers are responsible for the ads and we don't endorse the advertisers' products. The content of other people's Apps even if a link to their website is included on our App.
 
-> * any corruption or loss of data or other content which you or anyone else may experience after using services, or any problems you may have when you view or navigate our App.
++ - any corruption or loss of data or other content which you or anyone else may experience after using services, or any problems you may have when you view or navigate our App.
 
-> * any loss or damage if you do not follow these terms.
++ - any loss or damage if you do not follow these terms.
