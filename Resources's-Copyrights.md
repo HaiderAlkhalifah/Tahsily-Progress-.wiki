@@ -1,1 +1,1 @@
-![](https://storyset.com/illustration/welcome/amico#1477E0FF&hide=&hide=complete)
+Illustrations used in the app by [Freepik Storyset](https://storyset.com/)
