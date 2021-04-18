@@ -1,0 +1,1 @@
+![](https://storyset.com/illustration/welcome/amico#1477E0FF&hide=&hide=complete)
