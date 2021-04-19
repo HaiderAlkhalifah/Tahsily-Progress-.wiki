@@ -36,4 +36,4 @@ You can track any book you want by changing the settings.
 1. Set the first and last page of the same subject.
 2. press "Save changes".
 
-* Note: after changing your progress will go, So make sure about what you changed, To not edit it again.
+* Note: your progress will be lost as soon as you press "Save changes"!
