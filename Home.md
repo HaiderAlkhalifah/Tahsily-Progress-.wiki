@@ -23,17 +23,17 @@ This app allows you to track your Tahsily study progress.
 
 ![image unavailable](https://play-lh.googleusercontent.com/nslLKxBEncwJs1zAgMUS52D_s9E9iqOOWpjfKm2-SxCdKN-lXSEEPPqrvIdtCApKtdM=w1536-h792-rw)
 
-1. after pressing on the ( + ) button this text field will pop up for you.
-2. write the number on the last page you have done.
-3. press "Done"
+1. after pressing the ( + ) button this text field will pop up for you.
+2. Set the number of the last page you have done.
+3. press "Done".
 
 ## Changing the settings 
 
-You can put any book you want by changing the settings
+You can track any book you want by changing the settings.
 
 ![image unavailable](https://play-lh.googleusercontent.com/b-CzyhDYiM4I7I4B0jc6RMIyBXv5DnHzd7y312U84-DTyUPcU40np_tZbNSUZF3N0kvp=w1536-h792-rw)
 
-1. Chang the first page in the subject then put the last page in the same subject
-2. press "Save changes"
+1. Change the first page in the subject then put the last page in the same subject.
+2. press "Save changes".
 
 * Note: after changing your progress will go, So make sure about what you changed, To not edit it again.
