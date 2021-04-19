@@ -33,7 +33,7 @@ You can track any book you want by changing the settings.
 
 ![image unavailable](https://play-lh.googleusercontent.com/b-CzyhDYiM4I7I4B0jc6RMIyBXv5DnHzd7y312U84-DTyUPcU40np_tZbNSUZF3N0kvp=w1536-h792-rw)
 
-1. Change the first page in the subject then put the last page in the same subject.
+1. Set the first and last page of the same subject.
 2. press "Save changes".
 
 * Note: after changing your progress will go, So make sure about what you changed, To not edit it again.
