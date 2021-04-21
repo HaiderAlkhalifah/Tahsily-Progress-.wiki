@@ -6,7 +6,7 @@ This app allows you to track your Tahsily study progress.
 
 [Download](https://play.google.com/store/apps/details?id=com.haider.tahsily_progress) it from Google Play
 
-And if you have a desktop or an IOS device you can use [tahsily-progress-calculator](https://hadialqattan.github.io/tahsily-progress-calculator/) website by [Hadi Alqattan](https://github.com/hadialqattan). 
+Also if you don't have an Android device or you prefer using a browser, we have [Hadi](https://github.com/hadialqattan)'s [tahsily-progress-calculator](https://github.com/hadialqattan/tahsily-progress-calculator) website.
 
 
 
